@@ -18,6 +18,8 @@ Windows (PowerShell):
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
+deepak
+
 
 Windows (Command Prompt):
 
